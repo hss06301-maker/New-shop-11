@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متجر الإلكترونيات لغسيل المخ</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+     margin:0;
+      font-family:Tahoma,Arial;
+       background:linear-gradient(135deg,#16351c,#397b2c);
+        color:white;
+         text-align:center;
+}
+
+header{
+     padding:20px;
+      background:#102719;
+       border-bottom:3px solid #e9c342;
+}
+
+.logo{
+     width:85px;
+      height:85px;
+       object-fit:contain;
+        border-radius:50%;
+}
+
+h1{color:#ffdb55}
+
+button{
+     border:0;
+      padding:14px 22px;
+       border-radius:9px;
+        background:#f5ca35;
+         color:#151515;
+          font-size:17px;
+           font-weight:bold;
+            cursor:pointer;
+             margin:8px;
+}
+
+button:hover{background:#ffe987}
+
+.screen{
+     display:none;
+      padding:35px 15px;
+}
+
+.active{display:block}
+
+.intro-box{
+     max-width:500px;
+      margin:35px auto;
+       padding:30px 20px;
+        background:#102719;
+         border:2px solid #e9c342;
+          border-radius:18px;
+}
+
+.notice{
+     background:#f4cc39;
+      color:#222;
+       padding:13px;
+        border-radius:10px;
+         max-width:600px;
+          margin:20px auto;
+}
+
+.products{
+     display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+       gap:14px;
+        max-width:750px;
+         margin:25px auto;
+          padding:10px;
+}
+
+.product{
+     background:white;
+      color:#222;
+       border-radius:15px;
+        padding:15px 10px;
+         box-shadow:0 5px 15px #0005;
+}
+
+.product img{
+     width:100%;
+      height:125px;
+       object-fit:contain;
+}
+
+.product h2{
+     color:#26732f;
+      font-size:18px;
+}
+
+.description{
+     font-size:13px;
+      color:#555;
+       min-height:35px;
+}
+
+.price{
+     font-size:19px;
+      color:#238332;
+       font-weight:bold;
+        margin:12px;
+}
+
+.product button{
+     width:95%;
+      font-size:14px;
+       padding:12px 5px;
+}
+
+@media(max-width:350px){
+     .products{gap:8px;padding:5px}
+      .product h2{font-size:15px}
+}
+
+.modal{
+     display:none;
+      position:fixed;
+       inset:0;
+        background:#000c;
+         z-index:10;
+          align-items:center;
+           justify-content:center;
+            padding:15px;
+}
+
+.modal-box{
+     background:white;
+      color:#222;
+       border-radius:18px;
+        padding:30px 15px;
+         max-width:390px;
+          width:100%;
+}
+
+.modal-box h2{color:#246b2d}
+
+.no{background:#ddd}
+
+.hack-screen{
+     display:none;
+      position:fixed;
+       inset:0;
+        background:#050505;
+         color:white;
+          z-index:30;
+           align-items:center;
+            justify-content:center;
+             flex-direction:column;
+              padding:20px;
+}
+
+.skull{
+     font-size:100px;
+      animation:pulse 1s infinite alternate;
+}
+
+.hack-screen h1{
+     color:#ff3030;
+      font-size:27px;
+}
+
+.hack-screen p{
+     line-height:2;
+      font-size:17px;
+}
+
+.safe{
+     color:#7cff89;
+      font-weight:bold;
+}
+
+@keyframes pulse{
+     from{transform:scale(.9)}
+      to{transform:scale(1.1)}
+}
+
+footer{
+     background:#102719;
+      padding:22px;
+       margin-top:35px;
+        color:#ccc;
+}
+</style>
+</head>
+
+<body>
+
+<section class="screen active" id="intro">
+ <div class="intro-box">
+   <img src="40572.png" class="logo">
+     <h1>متجر الإلكترونيات لغسيل المخ</h1>
+       <p>أهلاً بك في أغرب متجر إلكتروني في العالم</p>
+         <button onclick="showAbout()">تعريف المتجر</button>
+          </div>
+          </section>
+
+          <section class="screen" id="about">
+           <div class="intro-box">
+             <h1>من نحن؟</h1>
+               <p>
+                  نحن متجر الإلكترونيات لغسيل المخ!
+                     <br><br>
+                        نقدم لك منتجات مجانية وخدمات
+                           لا يصدقها العقل!
+                              <br><br>
+                                 هدفنا نشر المقالب والمفاجآت
+                                   </p>
+                                     <button onclick="showStore()">استكشف المتجر</button>
+                                      </div>
+                                      </section>
+
+                                      <section class="screen" id="store">
+
+                                       <header>
+                                         <img src="40572.png" class="logo">
+                                           <h1>متجر الإلكترونيات لغسيل المخ</h1>
+                                             <p>كل شيء مجاني... أو هكذا تظن</p>
+                                              </header>
+
+                                               <div class="notice">
+                                                 جميع المنتجات مجانية!
+                                                   <br>هذا متجر تجريبي ساخر ولا توجد مشتريات حقيقية.
+                                                    </div>
+
+                                                     <h2>قائمة المنتجات</h2>
+
+                                                      <div class="products">
+
+                                                        <div class="product">
+                                                           <img src="40573.jpg">
+                                                              <h2>1,000 V-Bucks</h2>
+                                                                 <p class="description">عملة فورتنايت الافتراضية</p>
+                                                                    <div class="price">مجاني</div>
+                                                                       <button onclick="confirmBuy('1,000 V-Bucks')">اختر المنتج</button>
+                                                                         </div>
+
+                                                                           <div class="product">
+                                                                              <img src="40573.jpg">
+                                                                                 <h2>2,800 V-Bucks</h2>
+                                                                                    <p class="description">باقة عملات فورتنايت</p>
+                                                                                       <div class="price">مجاني</div>
+                                                                                          <button onclick="confirmBuy('2,800 V-Bucks')">اختر المنتج</button>
+                                                                                            </div>
+
+                                                                                              <div class="product">
+                                                                                                 <img src="40573.jpg">
+                                                                                                    <h2>5,000 V-Bucks</h2>
+                                                                                                       <p class="description">باقة العملات الكبيرة</p>
+                                                                                                          <div class="price">مجاني</div>
+                                                                                                             <button onclick="confirmBuy('5,000 V-Bucks')">اختر المنتج</button>
+                                                                                                               </div>
+
+                                                                                                                 <div class="product">
+                                                                                                                    <img src="40573.jpg">
+                                                                                                                       <h2>13,500 V-Bucks</h2>
+                                                                                                                          <p class="description">باقة العملات الأسطورية</p>
+                                                                                                                             <div class="price">مجاني</div>
+                                                                                                                                <button onclick="confirmBuy('13,500 V-Bucks')">اختر المنتج</button>
+                                                                                                                                  </div>
+
+                                                                                                                                   </div>
+                                                                                                                                   </section>
+
+                                                                                                                                   <div class="modal" id="confirm">
+                                                                                                                                    <div class="modal-box">
+                                                                                                                                      <h2>تأكيد الطلب</h2>
+                                                                                                                                        <p id="selectedProduct"></p>
+                                                                                                                                          <p>السعر: مجاني</p>
+                                                                                                                                            <h3>هل تريد الشراء الآن؟</h3>
+                                                                                                                                              <button onclick="startPrank()">نعم، أريد الشراء</button>
+                                                                                                                                                <button class="no" onclick="closeConfirm()">لا، رجوع</button>
+                                                                                                                                                 </div>
+                                                                                                                                                 </div>
+
+                                                                                                                                                 <div class="hack-screen" id="hack">
+                                                                                                                                                  <div class="skull">💀</div>
+                                                                                                                                                   <h1>تم اختراق حسابك بالكامل!</h1>
+                                                                                                                                                    <p>
+                                                                                                                                                      SYSTEM WARNING<br>
+                                                                                                                                                        YOUR ACCOUNT HAS BEEN HACKED<br>
+                                                                                                                                                          ACCESS GRANTED
+                                                                                                                                                           </p>
+
+                                                                                                                                                            <h2>لقد وقعت في المقلب!</h2>
+
+                                                                                                                                                             <p class="safe">
+                                                                                                                                                               لا تقلق، هذه شاشة تمثيلية فقط.
+                                                                                                                                                                 <br>
+                                                                                                                                                                   لم يتم اختراق حسابك أو الوصول إلى بياناتك.
+                                                                                                                                                                    </p>
+
+                                                                                                                                                                     <button onclick="backToStore()">العودة إلى المتجر</button>
+                                                                                                                                                                     </div>
+
+                                                                                                                                                                     <footer>
+                                                                                                                                                                      متجر الإلكترونيات لغسيل المخ © 2026
+                                                                                                                                                                       <p>متجر ساخر غير تابع لشركة Epic Games</p>
+                                                                                                                                                                       </footer>
+
+                                                                                                                                                                       <script>
+                                                                                                                                                                       function showScreen(id){
+                                                                                                                                                                         document.querySelectorAll('.screen').forEach(s=>{
+                                                                                                                                                                              s.classList.remove('active');
+                                                                                                                                                                         });
+                                                                                                                                                                          document.getElementById(id).classList.add('active');
+                                                                                                                                                                       }
+
+                                                                                                                                                                       function showAbout(){
+                                                                                                                                                                         showScreen('about');
+                                                                                                                                                                       }
+
+                                                                                                                                                                       function showStore(){
+                                                                                                                                                                         showScreen('store');
+                                                                                                                                                                       }
+
+                                                                                                                                                                       function confirmBuy(product){
+                                                                                                                                                                         document.getElementById('selectedProduct').innerText =
+                                                                                                                                                                          'المنتج المختار: '+product;
+
+                                                                                                                                                                           document.getElementById('confirm').style.display='flex';
+                                                                                                                                                                       }
+
+                                                                                                                                                                       function closeConfirm(){
+                                                                                                                                                                         document.getElementById('confirm').style.display='none';
+                                                                                                                                                                       }
+
+                                                                                                                                                                       function startPrank(){
+                                                                                                                                                                         document.getElementById('confirm').style.display='none';
+                                                                                                                                                                          document.getElementById('hack').style.display='flex';
+                                                                                                                                                                       }
+
+                                                                                                                                                                       function backToStore(){
+                                                                                                                                                                         document.getElementById('hack').style.display='none';
+                                                                                                                                                                          showScreen('store');
+                                                                                                                                                                       }
+                                                                                                                                                                       </script>
+
+                                                                                                                                                                       </body>
+                                                                                                                                                                       </html>
+                                                                                                                                                                       
+                                                                                                                                                                         })
+}
